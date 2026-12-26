@@ -77,6 +77,9 @@ artifacts:
   heartbeat/2026-12-18.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-25.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -89,7 +92,7 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-12-12T092833.yml:
+  kin/checks-2026-12-21T140332.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -161,6 +164,12 @@ artifacts:
   kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-20T005209.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-21T140332.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/afriex-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -210,9 +219,36 @@ artifacts:
   openapi/afriex-webhooks-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/afriex-balance-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/afriex-business-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/afriex-checkout-sessions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/afriex-customers-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/afriex-media-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/afriex-payment-methods-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/afriex-rates-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/afriex-sme-registration-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/afriex-transactions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/afriex-webhooks-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/afriex-packages.yml:
     method: searched
     evidence: declared in the artifact
